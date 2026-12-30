@@ -40,6 +40,6 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "firebase-tools": "^15.37.0"
+    "firebase-tools": "^16.0.1"
   }
 }
